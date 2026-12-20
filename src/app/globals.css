@@ -83,11 +83,11 @@ h6 {
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-surface-border bg-white px-6 py-3 text-sm font-semibold text-navy-brand shadow-soft transition-all duration-200 hover:border-teal-brand/40 hover:bg-teal-light/40 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-brand focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-surface-border bg-white px-6 py-3 text-sm font-semibold text-navy-brand shadow-soft transition-all duration-200 hover:border-teal-brand hover:bg-teal-light hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-brand focus-visible:ring-offset-2;
   }
 
   .section-eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border border-teal-brand/20 bg-teal-light/70 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-teal-dark;
+    @apply inline-flex items-center gap-2 rounded-full border border-teal-brand bg-teal-light px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-teal-dark;
   }
 }
 
