@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Centralized Fintuity Brand Design Tokens
+     Extracted as approximate references from the Fintuity brochure.
+     Update these values here to adjust the theme globally. */
+  --color-primary-teal: #3b817c;
+  --color-primary-teal-dark: #2c6460;
+  --color-primary-teal-light: #e7f2f0;
+  --color-deep-navy: #202d4b;
+  --color-deep-navy-soft: #2c3d63;
+  --color-deep-navy-deep: #151f35;
+  --color-secondary-mint: #a9dccb;
+  --color-secondary-mint-soft: #e3f4ee;
+  --color-background: #f7f8f6;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #fcfdfc;
+  --color-border: #e1e6e4;
+  --color-ink-primary: #172033;
+  --color-muted-grey: #5a6475;
+  --color-subtle-grey: #7d8796;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-background);
+  color: var(--color-ink-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-ink-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+::selection {
+  background-color: var(--color-secondary-mint);
+  color: var(--color-deep-navy);
+}
+
+@layer components {
+  .container-fintuity {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-teal-brand px-6 py-3 text-sm font-semibold text-white shadow-glow transition-all duration-200 hover:bg-teal-dark hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-brand focus-visible:ring-offset-2;
+  }
+
+  .btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-navy-brand px-6 py-3 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:bg-navy-soft hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-brand focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-surface-border bg-white px-6 py-3 text-sm font-semibold text-navy-brand shadow-soft transition-all duration-200 hover:border-teal-brand/40 hover:bg-teal-light/40 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-brand focus-visible:ring-offset-2;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-teal-brand/20 bg-teal-light/70 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-teal-dark;
+  }
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7d1cf;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-teal);
+}
